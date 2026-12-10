@@ -1,0 +1,43 @@
+/* 講義ページ共通ナビ：一覧へ戻る・前後移動・読了 */
+.sne-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 18px;font-size:13px;font-weight:700;color:#066e73;text-decoration:none;padding:6px 12px;border:1px solid #cfe3e2;border-radius:999px;background:#f1f9f8;transition:background .15s,transform .15s}
+.sne-back:hover{background:#dff0ee;transform:translateX(-2px)}
+.sne-pager{margin:40px 0 24px;display:grid;gap:14px}
+.sne-done{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;border-radius:14px;border:2px dashed #9fcfcc;background:#f1f9f8;color:#066e73;font:inherit;font-weight:700;cursor:pointer;transition:all .2s}
+.sne-done:hover{background:#e3f3f1}
+.sne-done[aria-pressed="true"]{border-style:solid;border-color:#087f83;background:#087f83;color:#fff}
+.sne-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sne-card{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border-radius:14px;background:#fff;border:1px solid #dce5eb;text-decoration:none;color:#172b40;transition:border-color .15s,box-shadow .15s,transform .15s}
+.sne-card:hover{border-color:#087f83;box-shadow:0 8px 24px -12px rgba(8,127,131,.45);transform:translateY(-2px)}
+.sne-card small{font-size:11px;font-weight:700;letter-spacing:.14em;color:#087f83}
+.sne-card strong{font-size:15px;line-height:1.5}
+.sne-card.next{text-align:right;background:linear-gradient(135deg,#172b40,#1d4a5c);border-color:transparent;color:#fff}
+.sne-card.next small{color:#82d5cf}
+.sne-card.empty{visibility:hidden}
+.sne-top{position:fixed;right:18px;bottom:18px;z-index:50;width:44px;height:44px;border-radius:50%;border:none;background:#172b40;color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.sne-top.show{opacity:1;pointer-events:auto}
+.sne-card:focus-visible,.sne-done:focus-visible,.sne-back:focus-visible,.sne-top:focus-visible{outline:3px solid #0da5a0;outline-offset:2px}
+@media(max-width:640px){.sne-row{grid-template-columns:1fr}.sne-card.next{text-align:left}.sne-card.empty{display:none}}
+@media print{.sne-pager,.sne-back,.sne-top{display:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* 見出しの復元：Tailwind の初期化 CSS が元の見出しスタイルを打ち消しているため */
+main section>h2{font-size:1.55rem;font-weight:800;line-height:1.45;margin:2px 0 18px;padding-bottom:12px;border-bottom:2px solid #e3edf1;color:#172b40}
+main section>h3,main section h3{font-size:1.1rem;font-weight:700;margin:28px 0 10px;padding-left:12px;border-left:4px solid #0da5a0;color:#172b40;line-height:1.5}
+main section .eyebrow{display:block;margin-bottom:6px}
+main header.hero h1{margin:14px 0 6px}
+main header.hero>p{margin:6px 0;color:#cfe0ea}
+main header.hero>p:nth-of-type(1){font-size:15px;letter-spacing:.03em;color:#82d5cf}
+main header.hero .metric{margin-top:22px}
+main section ol,main section ul{padding-left:1.6em}
+main section ol{list-style:decimal}
+main section li{margin:6px 0}
+@media(max-width:767px){main section>h2{font-size:1.3rem}}
+
+/* 続きから再開・自動読了の通知 */
+.sne-toast{position:fixed;left:0;right:0;margin:0 auto;width:max-content;bottom:22px;transform:translateY(24px);z-index:60;max-width:min(92vw,560px);display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;padding:14px 18px;border-radius:14px;background:#172b40;color:#fff;font-size:14px;line-height:1.6;box-shadow:0 14px 34px -10px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.sne-toast.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.sne-toast button{font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:6px 14px;cursor:pointer;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff}
+.sne-toast .sne-go{background:#82d5cf;border-color:#82d5cf;color:#08323a}
+.sne-toast button:focus-visible{outline:3px solid #82d5cf;outline-offset:2px}
+.sne-quizlog{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:#f1f9f8;border:1px solid #cfe3e2;color:#066e73;font-size:13px;font-weight:700}
+@media print{.sne-toast,.sne-quizlog{display:none!important}}

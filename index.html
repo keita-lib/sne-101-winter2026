@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>戦略的交渉工学 SNE-101 | 2026年 冬期特別講座</title>
+<meta name="description" content="全24講・72時間。交渉心理、ゲーム理論、価格戦略、契約設計までを体系的に学ぶ冬期特別講座の講義資料。">
+<meta property="og:title" content="戦略的交渉工学 SNE-101 | 2026年 冬期特別講座">
+<meta property="og:description" content="全24講・72時間。交渉心理からゲーム理論、価格戦略、契約設計まで。">
+<meta name="theme-color" content="#0f1f30">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23172b40'/%3E%3Cpath d='M8 21l5-10 4 7 3-5 4 8' fill='none' stroke='%2382d5cf' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#172b40;--deep:#0f1f30;--muted:#5b6d7e;--accent:#087f83;--mint:#82d5cf;--line:#dce5eb;--bg:#f4f7f9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* ヒーロー */
+.hero{position:relative;overflow:hidden;color:#fff;background:
+ radial-gradient(900px 420px at 85% -10%,rgba(13,165,160,.45),transparent 60%),
+ radial-gradient(700px 400px at 0% 110%,rgba(46,98,160,.45),transparent 60%),
+ linear-gradient(160deg,#0f1f30,#172b40 55%,#16405a)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000 30%,transparent);-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent)}
+.hero .wrap{position:relative;padding-top:72px;padding-bottom:64px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.eyebrow{font-size:12px;letter-spacing:.22em;font-weight:700;color:var(--mint)}
+h1{margin:14px 0 10px;font-size:clamp(2rem,5.4vw,3.6rem);line-height:1.2;font-weight:900;letter-spacing:.01em}
+h1 span{display:block;font-size:.42em;font-weight:500;letter-spacing:.18em;color:var(--mint);margin-top:10px}
+.lead{max-width:34em;color:#cfe0ea;margin:18px 0 0;font-size:15.5px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
+.btn.primary{background:var(--mint);color:#08323a}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 26px -8px rgba(130,213,207,.7)}
+.btn.ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+
+/* 進捗リング */
+.ring{display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:20px 24px;backdrop-filter:blur(6px)}
+.ring svg{width:92px;height:92px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .bg{stroke:rgba(255,255,255,.15)}
+.ring .fg{stroke:var(--mint);stroke-linecap:round;stroke-dasharray:264;stroke-dashoffset:264;transition:stroke-dashoffset .6s}
+.ring b{display:block;font-size:30px;line-height:1.1}
+.ring small{color:#b8cfdc;font-size:12px}
+.ring button{margin-top:8px;background:none;border:none;color:#9fc3d4;font:inherit;font-size:12px;text-decoration:underline;cursor:pointer;padding:0}
+
+/* 統計 */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:22px 10px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-size:26px;color:var(--accent);line-height:1.2}
+.stat span{font-size:12.5px;color:var(--muted)}
+
+/* ツールバー */
+.tools{position:sticky;top:0;z-index:20;background:rgba(244,247,249,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tools .wrap{display:flex;gap:14px;align-items:center;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.search{flex:1;min-width:200px;position:relative}
+.search input{width:100%;padding:11px 16px 11px 42px;border-radius:999px;border:1px solid var(--line);background:#fff;font:inherit;font-size:14.5px;color:var(--ink)}
+.search input:focus{outline:3px solid rgba(13,165,160,.35);border-color:var(--accent)}
+.search svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:2}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font:inherit;font-size:13px;color:var(--muted);cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* フェーズ */
+main{padding-bottom:70px}
+.phase{margin-top:48px}
+.phase-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.phase-no{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+.phase-head h2{margin:0;font-size:1.5rem}
+.phase-head p{margin:0;color:var(--muted);font-size:14px}
+.phase-head .cnt{margin-left:auto;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px;overflow:hidden;transition:transform .18s,box-shadow .18s,border-color .18s}
+.card-link{color:inherit;text-decoration:none}
+.card-link::after{content:"";position:absolute;inset:0;z-index:1;border-radius:16px}
+.card-link:focus-visible{outline:none}
+.card-link:focus-visible::after{outline:3px solid #0da5a0;outline-offset:-3px}
+.card::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .25s}
+.card:hover{transform:translateY(-4px);border-color:#b7d8d6;box-shadow:0 16px 32px -18px rgba(23,43,64,.45)}
+.card:hover::after{transform:scaleY(1)}
+.num{font-size:44px;font-weight:900;line-height:1;color:#e3edf1;font-variant-numeric:tabular-nums;transition:color .2s}
+.card:hover .num{color:#bfe3e0}
+.card h3{margin:10px 0 2px;font-size:16.5px;line-height:1.5}
+.card .en{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 14px}
+.meta{margin-top:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}
+.tag{padding:3px 10px;border-radius:999px;background:#eaf5f4;color:#066e73;font-weight:700}
+.tag.hard{background:#fdf0e4;color:#a2540d}
+.tag.exam{background:#f0e9fb;color:#5b34a3}
+.time{color:var(--muted)}
+.check{position:absolute;z-index:2;right:14px;top:14px;width:30px;height:30px;border-radius:50%;border:2px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:all .15s}
+.check svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:3;opacity:0}
+.check:hover{border-color:var(--accent)}
+.check:focus-visible{outline:3px solid #0da5a0;outline-offset:2px}
+.bar{height:5px;border-radius:5px;background:#e8eff3;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#0da5a0,#82d5cf);border-radius:5px}
+.resume-note{font-size:12px;color:var(--accent);font-weight:700;margin:-6px 0 10px;line-height:1.5}
+.tag.quiz{background:#e8f1fb;color:#1f5aa0}
+.tag.review{background:#fdecec;color:#b3261e}
+.card.done .check{background:var(--accent);border-color:var(--accent)}
+.card.done .check svg{opacity:1}
+.card.done .num{color:#bfe3e0}
+.card.done{background:#f5fbfa}
+.empty{display:none;text-align:center;padding:60px 0;color:var(--muted)}
+
+/* 設計案リンク・フッター */
+.plan{margin-top:56px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(135deg,#172b40,#1d4a5c);color:#fff;border-radius:20px;padding:28px 32px;text-decoration:none}
+.plan h2{margin:0 0 4px;font-size:1.2rem}
+.plan p{margin:0;color:#b8cfdc;font-size:14px}
+footer{padding:30px 0 50px;text-align:center;color:var(--muted);font-size:12.5px}
+
+@media(max-width:760px){
+ .hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:40px}
+ .stats .wrap{grid-template-columns:repeat(2,1fr)}
+ .stat:nth-child(2){border-right:none}
+ .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .phase-head .cnt{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">WINTER SPECIAL LECTURE 2026</div>
+    <h1>戦略的交渉工学<span>SNE-101</span></h1>
+    <p class="lead">人の判断のくせから、ゲーム理論、価格戦略、契約設計まで。交渉を「経験」ではなく「設計できるもの」として学ぶ、全24講の冬期特別講座です。</p>
+    <div class="cta">
+      <a class="btn primary" id="resume" href="SNE-101_Lecture01.html">第1講から始める →</a>
+      <a class="btn ghost" href="strategic_negotiation_winter_2026.html">カリキュラム設計案</a>
+    </div>
+  </div>
+  <div class="ring" aria-live="polite">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" id="ringfg" cx="50" cy="50" r="42"/></svg>
+    <div><b id="ringnum">0 / 24</b><small>読了した講義</small><br><button id="reset" type="button">進捗をリセット</button></div>
+  </div>
+</div></header>
+
+<section class="stats" aria-label="講座の概要"><div class="wrap">
+  <div class="stat"><b>24講</b><span>全講義数</span></div>
+  <div class="stat"><b>72時間</b><span>標準学習時間（1講 180分）</span></div>
+  <div class="stat"><b>5フェーズ</b><span>基礎から総合評価まで</span></div>
+  <div class="stat"><b>演習・試験つき</b><span>各講にクイズと演習</span></div>
+</div></section>
+
+<div class="tools"><div class="wrap">
+  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="講義を検索（例：アンカリング、価格、契約）" aria-label="講義を検索"></label>
+  <div class="chips" id="chips" role="group" aria-label="絞り込み">
+    <button class="chip" data-f="all" aria-pressed="true" type="button">すべて</button>
+    <button class="chip" data-f="todo" aria-pressed="false" type="button">未読</button>
+    <button class="chip" data-f="done" aria-pressed="false" type="button">読了</button>
+    <button class="chip" data-f="review" aria-pressed="false" type="button">要復習</button>
+  </div>
+</div></div>
+
+<main class="wrap" id="list"></main>
+<p class="empty wrap" id="empty">該当する講義がありません。</p>
+
+<div class="wrap"><a class="plan" href="strategic_negotiation_winter_2026.html">
+  <div><h2>講座全体のカリキュラム設計案</h2><p>学習目標、評価設計、全24講の構成を一枚にまとめています。</p></div>
+  <span class="btn primary">設計案を見る →</span>
+</a></div>
+<footer>SNE-101 / 2026年 冬期特別講座　読了の記録はこのブラウザ内にのみ保存されます</footer>
+
+<script src="assets/lectures.js"></script>
+<script src="assets/store.js"></script>
+<script>
+(function(){
+  var D=window.SNE, S=window.SneStore, L=D.lectures, P=D.phases;
+  var filter="all", query="";
+  var list=document.getElementById("list");
+  var PASS=0.8;
+
+  function tagClass(l){return l.n>=23?"exam":(/最上級|数理/.test(l.level)?"hard":"")}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function needsReview(q){return !!q&&q.total>0&&q.s/q.total<PASS}
+
+  function render(){
+    var done=S.done(), prog=S.prog(), quiz=S.quiz(), html="", shown=0;
+    P.forEach(function(p,i){
+      var items=L.filter(function(l){
+        if(l.n<p[0]||l.n>p[1])return false;
+        var d=done.indexOf(l.n)>=0;
+        if(filter==="todo"&&d)return false;
+        if(filter==="done"&&!d)return false;
+        if(filter==="review"&&!needsReview(quiz[l.n]))return false;
+        if(query&&(l.t+" "+l.en+" "+l.level).toLowerCase().indexOf(query)<0)return false;
+        return true;
+      });
+      if(!items.length)return;
+      shown+=items.length;
+      var dn=L.filter(function(l){return l.n>=p[0]&&l.n<=p[1]&&done.indexOf(l.n)>=0}).length;
+      html+='<section class="phase"><div class="phase-head"><span class="phase-no">PHASE '+(i+1)+'</span><h2>'+p[2]+'</h2><p>'+p[3]+'</p><span class="cnt">'+dn+' / '+(p[1]-p[0]+1)+' 読了</span></div><div class="grid">';
+      items.forEach(function(l){
+        var d=done.indexOf(l.n)>=0, nn=("0"+l.n).slice(-2), pr=prog[l.n], q=quiz[l.n];
+        var inprog=!d&&pr&&pr.idx>=1;
+        var href=l.f+(inprog?"#"+pr.id:"");
+        var qtag="";
+        if(q){qtag='<span class="tag '+(needsReview(q)?"review":"quiz")+'">クイズ '+q.s+'/'+q.total+(needsReview(q)?"・要復習":"")+'</span>'}
+        html+='<article class="card'+(d?" done":"")+'"><span class="num" aria-hidden="true">'+nn+'</span>'+
+          '<h3><a class="card-link" href="'+href+'">第'+l.n+'講　'+esc(l.t)+'</a></h3><p class="en">'+esc(l.en)+'</p>'+
+          (inprog?'<div class="bar" role="img" aria-label="読書位置 '+(pr.idx+1)+' / '+pr.total+'"><i style="width:'+Math.round((pr.idx+1)/pr.total*100)+'%"></i></div><p class="resume-note">続き：第'+(pr.idx+1)+'節 '+esc(pr.title)+'</p>':'')+
+          '<div class="meta"><span class="tag '+tagClass(l)+'">'+esc(l.level)+'</span><span class="time">180分</span>'+qtag+'</div>'+
+          '<button class="check" type="button" data-n="'+l.n+'" aria-pressed="'+d+'" aria-label="第'+l.n+'講を読了にする"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></button></article>';
+      });
+      html+='</div></section>';
+    });
+    list.innerHTML=html;
+    document.getElementById("empty").style.display=shown?"none":"block";
+    document.getElementById("ringnum").textContent=done.length+" / 24";
+    document.getElementById("ringfg").style.strokeDashoffset=264*(1-done.length/24);
+
+    // 続きから：最後に読んだ未読了の講義。無ければ最初の未読。
+    var r=document.getElementById("resume"), latest=null;
+    L.forEach(function(l){
+      var pr=prog[l.n];
+      if(pr&&pr.idx>=1&&done.indexOf(l.n)<0&&(!latest||pr.t>prog[latest.n].t))latest=l;
+    });
+    var next=L.filter(function(l){return done.indexOf(l.n)<0})[0];
+    if(latest){r.textContent="続きから：第"+latest.n+"講 第"+(prog[latest.n].idx+1)+"節 →";r.href=latest.f+"#"+prog[latest.n].id}
+    else if(done.length===0){r.textContent="第1講から始める →";r.href=L[0].f}
+    else if(next){r.textContent="続きから：第"+next.n+"講 →";r.href=next.f}
+    else{r.textContent="全講義を読了しました";r.href=L[0].f}
+  }
+  list.addEventListener("click",function(e){
+    var b=e.target.closest(".check"); if(!b)return;
+    var n=+b.dataset.n;
+    S.setDone(n,!S.isDone(n),true); render();
+    var again=list.querySelector('.check[data-n="'+n+'"]'); if(again)again.focus();
+  });
+  document.getElementById("q").addEventListener("input",function(e){query=e.target.value.trim().toLowerCase();render()});
+  document.getElementById("chips").addEventListener("click",function(e){
+    var c=e.target.closest(".chip"); if(!c)return;
+    filter=c.dataset.f;
+    document.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed",x===c)});
+    render();
+  });
+  document.getElementById("reset").addEventListener("click",function(){
+    if(confirm("読了・読書位置・クイズ得点の記録をすべて消します。よろしいですか？")){S.clear();render()}
+  });
+  addEventListener("pageshow",render);
+  render();
+})();
+</script>
+</body></html>
